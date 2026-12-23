@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>AR</title>
+  <rect width="64" height="64" rx="14" fill="#0b090f"/>
+  <path fill="#fff" fill-rule="evenodd" d="M4 50 21 14h9l4 36h-9l-.6-7h-8L13 50Zm15.2-14h5L23 25Z"/>
+  <path fill="#fff" d="M33 14h10c15 0 16 19 5 23l4 6a8 8 0 0 0-4 7h-4l-8-19h7a4.5 4.5 0 0 0 0-9h-9Z"/>
+  <circle cx="55" cy="49" r="6" fill="#ff304b"/>
+</svg>
